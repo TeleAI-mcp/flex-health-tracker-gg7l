@@ -1,2 +1,3 @@
-# flex-health-tracker-gg7l
-Automated issue comment bot repository
+# Flex Health Tracker Gg7L
+
+Automated issue comment bot repository.
